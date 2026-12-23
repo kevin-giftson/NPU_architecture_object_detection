@@ -1,0 +1,32 @@
+# Python
+.venv*/
+__pycache__/
+*.pyc
+
+# Photos and datasets: contain people's faces or third-party images. Never publish.
+webcam_data/
+Safety Helmet*/
+*.jpg
+*.jpeg
+*.png
+*.zip
+
+# Contains the real board address; the public copy is docs/BOARD_TESTING_GUIDE.md
+/BOARD_TESTING_GUIDE.md
+
+# Build output (rebuild with yolo26_stream/build.sh), except the converted NPU models
+yolo26_stream/dist/yolo26_stream_a733/*
+!yolo26_stream/dist/yolo26_stream_a733/model/
+
+# Logs, training runs, intermediate models
+*.log
+runs/
+*.onnx
+helmet_train/board_test/
+helmet_train/board_test_webcam/
+
+# Secrets and local settings
+.env
+*.pem
+id_*
+.claude/

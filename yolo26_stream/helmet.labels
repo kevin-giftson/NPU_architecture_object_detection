@@ -1,0 +1,4 @@
+# Class names for the helmet model, in training order (0, 1).
+# Optional colour after the name (#RRGGBB).
+helmet_on #00C853
+no_helmet #FF1744
